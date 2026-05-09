@@ -41,8 +41,13 @@ export default function Navbar() {
             >
               AFC
             </span>
-            <span className="hidden sm:block text-white text-xs font-semibold tracking-wider uppercase">
-              {GYM.name}
+            <span className="flex flex-col leading-tight">
+              <span className="text-white text-[9px] sm:text-[10px] font-bold tracking-[0.15em] uppercase">
+                Awasthi
+              </span>
+              <span className="text-white text-[9px] sm:text-[10px] font-bold tracking-[0.15em] uppercase">
+                Fitness Club
+              </span>
             </span>
           </a>
 
